@@ -9,11 +9,13 @@ Me interesa el desarrollo backend y full stack: APIs, bases de datos y productos
   Node.js · Express · PostgreSQL · JWT · Docker · GitHub Actions · React Native · TypeScript
 - **[ClientFind](https://github.com/FernandoPavez/ClientFind)**: herramienta que encuentra negocios sin sitio web o con un sitio lento, para ofrecerles servicios web.
   Node.js · JavaScript · Google Places API · PageSpeed Insights API · Telegram Bot API
+- **[Monitor de inventario](https://github.com/FernandoPavez/monitor-inventario)**: revisa qué equipos de una red responden, guarda el historial y exporta la disponibilidad.
+  Python · SQLite · pytest · GitHub Actions
 
 ## Con qué trabajo
 
-- **Backend:** Node.js, Express, APIs REST, autenticación JWT y control de acceso por roles
-- **Datos:** PostgreSQL, SQL
+- **Backend:** Node.js, Express, APIs REST, autenticación JWT y control de acceso por roles, Python
+- **Datos:** PostgreSQL, SQLite, SQL
 - **Frontend:** JavaScript, HTML, CSS
 - **DevOps:** Docker, GitHub Actions, Git
 - **Forma de trabajo:** Scrum, ramas por historia de usuario y revisión de código en pull requests
