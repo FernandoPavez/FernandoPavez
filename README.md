@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hola, soy Fernando Pavez 👋
 
-<!--
-**FernandoPavez/FernandoPavez** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Egresado de Ingeniería en Informática (Duoc UC), en práctica profesional en soporte TI en el sector público.
+Me interesa el desarrollo backend y full stack: APIs, bases de datos y productos que resuelven un problema concreto.
 
-Here are some ideas to get you started:
+## Proyectos destacados
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **[SalaAbierta](https://github.com/Koryyy1/SalaAbierta)**: proyecto de título. App móvil y web para colegios que reúne asistencia, notas, anotaciones y la comunicación con apoderados, con registro de cada cambio y una asistente con IA. Fui líder de proyecto y responsable de backend y datos.
+  Node.js · Express · PostgreSQL · JWT · Docker · GitHub Actions · React Native · TypeScript
+- **[ClientFind](https://github.com/FernandoPavez/ClientFind)**: herramienta que encuentra negocios sin sitio web o con un sitio lento, para ofrecerles servicios web.
+  Node.js · JavaScript · Google Places API · PageSpeed Insights API · Telegram Bot API
+
+## Con qué trabajo
+
+- **Backend:** Node.js, Express, APIs REST, autenticación JWT y control de acceso por roles
+- **Datos:** PostgreSQL, SQL
+- **Frontend:** JavaScript, HTML, CSS
+- **DevOps:** Docker, GitHub Actions, Git
+- **Forma de trabajo:** Scrum, ramas por historia de usuario y revisión de código en pull requests
+
+## Ahora mismo
+
+- 🔧 Práctica profesional en soporte TI: incidencias, cuentas de usuario, inventario de equipos y correcciones en bases de datos
+- 🌱 Aprendiendo Django y React con TypeScript
