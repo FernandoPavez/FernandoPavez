@@ -11,6 +11,8 @@ Me interesa el desarrollo backend y full stack: APIs, bases de datos y productos
   Node.js · JavaScript · Google Places API · PageSpeed Insights API · Telegram Bot API
 - **[Monitor de inventario](https://github.com/FernandoPavez/monitor-inventario)**: revisa qué equipos de una red responden, guarda el historial y exporta la disponibilidad.
   Python · SQLite · pytest · GitHub Actions
+- **[Establecimientos de salud](https://github.com/FernandoPavez/analisis-establecimientos-salud)**: análisis de datos abiertos del Ministerio de Salud: descarga, limpieza y respuestas con SQL.
+  Python · pandas · SQLite · SQL
 
 ## Con qué trabajo
 
